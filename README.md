@@ -14,9 +14,9 @@ This was built as a learning project to better understand ray casting and simula
 
 ## Features
 
-- **500 rays, all around.** They leave the light source in every direction across a 1200×800 window.
-- **Real-time shadows.** Rays stop when they hit the white disc, which bounces up and down on its own.
-- **You hold the lamp.** Drag with a mouse button held to move the light.
+- **You hold the lamp** - hold a mouse button and drag the light around.
+- **Shadows that move** - a bouncing white disc blocks the light in real time.
+- **Light in every direction** - 500 rays fan out from your lamp.
 
 ## Build and run
 
